@@ -1,0 +1,12 @@
+{
+  "name": "physics2d",
+  "version": "1.0.0",
+  "description": "A 2D rigid-body physics engine: SAT collisions, contact clipping, sequential impulses with friction, spatial hashing",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
